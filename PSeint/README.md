@@ -1,0 +1,1 @@
+Pseudocódigo del invernadero inteligente 
